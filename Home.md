@@ -34,8 +34,6 @@ Comments are what you use to annotate code. Good code is commented well. Comment
 
 //This is the pin on the Arduino that the LED is plugged into
 int LEDpin = 9
-1
-2
 //This is the pin on the Arduino that the LED is plugged into
 int LEDpin = 9
 Now, in 3 months when I review this program, I know where to stick my LED.
@@ -44,7 +42,6 @@ Comments will be ignored by the compiler – so you can write whatever you like 
 
 
 /* The multi-line comment opens with a single backslash followed by an asterisk. Everything that follows is grayed out and will be ignored by the compiler, until you close the comment using first an asterisk and then a backslash like so */
-1
 /* The multi-line comment opens with a single backslash followed by an asterisk. Everything that follows is grayed out and will be ignored by the compiler, until you close the comment using first an asterisk and then a backslash like so */
 Comments are like the footnotes of code, except far more prevalent and not at the bottom of the page.
 
@@ -63,38 +60,11 @@ Remember – no curly brace may go unclosed!
 Functions ( )
 Let’s switch gears a bit and talk about functions.
 
-Functions are pieces of code that are used so often that they are encapsulated in certain keywords so that you can use them more easily. For example, a function could be the following set of instructions…
-
-
-Wash Dog
-1. Get a bucket
-2. Fill it with water
-3. Add soap
-4. Find dog
-5. Lather dog
-6. Wash dog
-7. Rinse dog
-8. Dry dog
-9. Put away bucket
-
-Wash Dog
-1. Get a bucket
-2. Fill it with water
-3. Add soap
-4. Find dog
-5. Lather dog
-6. Wash dog
-7. Rinse dog
-8. Dry dog
-9. Put away bucket
-This set of simple instructions could be encapsulated in a function that we call WashDog. Every time we want to carry out all those instructions we just type WashDog and voila – all the instructions are carried out.
+Functions are pieces of code that are used so often that they are encapsulated in certain keywords so that you can use them more easily. 
 
 In Arduino, there are certain functions that are used so often they have been built into the IDE. When you type them, the name of the function will appear orange. The function pinMode(), for example, is a common function used to designate the mode of an Arduino pin.
 
 What’s the deal with the parentheses following the function pinMode? Many functions require arguments to work. An argument is an information the function uses when it runs.
-
-For our WashDog function, the arguments might be dog name and soap type, or temperature and size of the bucket.
-
 
 pinMode(13, OUTPUT);
 //Sets the mode of an Arduino pin
